@@ -4,9 +4,11 @@ function App() {
   return (
     <div className="app">
       <video
-        src="/Prakhar_Gupta.mp4"   // make sure this name matches
+        src="/Prakhar_Gupta.mp4"
         controls
         playsInline
+        webkit-playsinline="true"
+        preload="metadata"
         className="video"
       />
     </div>

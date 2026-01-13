@@ -3,21 +3,24 @@ html, body, #root {
   padding: 0;
   width: 100%;
   height: 100%;
+  background-color: #3f72b7;
 }
 
+/* Fix mobile viewport height */
 .app {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  min-height: 100svh;  /* IMPORTANT */
   background-color: #3f72b7;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
+/* Video fixes for mobile */
 .video {
   width: 100%;
-  height: 100%;
   max-width: 100%;
-  max-height: 100%;
-  object-fit: contain; /* keeps full video visible */
+  height: auto;         /* FIX */
+  max-height: 100svh;
+  object-fit: contain;
 }
